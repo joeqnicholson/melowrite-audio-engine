@@ -1,0 +1,21 @@
+{
+  "name": "com.melowrite.audio",
+  "version": "0.1.23",
+  "displayName": "Melowrite Audio Engine",
+  "description": "Use Melowrite in Unity projects. Real-time sequencer with synths, samplers, SoundFont playback. Middleware for sound effects, adaptive music and spatial audio. Windows desktop only.",
+  "unity": "2021.3",
+  "license": "PolyForm-Shield-1.0.0",
+  "keywords": ["audio", "music", "sequencer", "daw", "tracker", "soundfont"],
+  "samples": [
+    {
+      "displayName": "Melowrite Platformer",
+      "description": "Kenney's Godot 3D platformer ported to Unity. The project is set up to show how Melowrite can change songs, change tempo and play sound effects.",
+      "path": "Samples~/MelowritePlatformer"
+    }
+  ],
+  "author": {
+    "name": "Joe Nicholson",
+    "url": "https://www.melowrite.org"
+  },
+  "documentationUrl": "https://www.melowrite.org/docs"
+}

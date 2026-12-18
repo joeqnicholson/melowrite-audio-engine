@@ -1,0 +1,2044 @@
+{
+  "Name": "Melo, world!",
+  "Tempo": 120,
+  "PPQN": 96,
+  "BeatsPerBar": 4,
+  "BeatUnit": 4,
+  "ActiveChunkIndex": 0,
+  "SelectedTrackIndex": 4,
+  "EditorSession": {
+    "ChunkTab": 0,
+    "EditorTab": 0,
+    "FocusedPanel": 3,
+    "Selection": {
+      "ChunkIndex": 0,
+      "EntryIndex": 1,
+      "StartTick": 0
+    },
+    "PadRacks": [
+      {
+        "TrackId": "1473d3f3-db37-49ab-977a-9ac640e8517f",
+        "SelectedPad": 6,
+        "ShowPadEffects": false
+      }
+    ]
+  },
+  "Tracks": [
+    {
+      "Id": "3cb747a2-0383-4ab1-8ba4-a02453e5f72d",
+      "Name": "Nylon Guitar",
+      "Volume": 0.65,
+      "Pan": -0.45,
+      "Muted": false,
+      "Solo": false,
+      "IconCol": 3,
+      "IconRow": 3,
+      "Family": "Guitar",
+      "Roles": [
+        "Chords",
+        "Lead"
+      ],
+      "Preset": "Nylon Guitar.json",
+      "Instrument": {
+        "Type": "FmSynth",
+        "Params": {
+          "attack": 0,
+          "decay": 0,
+          "sustain": 1,
+          "release": 0,
+          "mono": 0,
+          "algorithm": 5,
+          "feedback": 0,
+          "op1/ratio": 1,
+          "op2/ratio": 1,
+          "op3/ratio": 3,
+          "op4/ratio": 1,
+          "op1/level": 0.4,
+          "op2/level": 0.92,
+          "op3/level": 0.2,
+          "op4/level": 0.6,
+          "op1/detune": 0,
+          "op2/detune": 0,
+          "op3/detune": 0,
+          "op4/detune": 0,
+          "op1/attack": 0.003,
+          "op2/attack": 0.003,
+          "op3/attack": 0.003,
+          "op4/attack": 0.003,
+          "op1/decay": 0.15,
+          "op2/decay": 0.8,
+          "op3/decay": 0.08,
+          "op4/decay": 0.5,
+          "op1/sustain": 0,
+          "op2/sustain": 0,
+          "op3/sustain": 0,
+          "op4/sustain": 0,
+          "op1/release": 0.2,
+          "op2/release": 0.2,
+          "op3/release": 0.2,
+          "op4/release": 0.2,
+          "op1/fade": 0,
+          "op2/fade": 2.5,
+          "op3/fade": 0,
+          "op4/fade": 1.6,
+          "op1/rateScale": 2,
+          "op2/rateScale": 2,
+          "op3/rateScale": 2,
+          "op4/rateScale": 2,
+          "vibrato/depth": 0,
+          "vibrato/rate": 5,
+          "vibrato/delay": 0.1,
+          "dacCrunch": 0,
+          "volume": 1
+        }
+      },
+      "Effects": []
+    },
+    {
+      "Id": "e92bd78b-b91a-40ce-9687-5babf3a98e27",
+      "Name": "Cozy Oo Lead",
+      "Volume": 0.78,
+      "Pan": 0.45000005,
+      "Muted": false,
+      "Solo": false,
+      "IconCol": 6,
+      "IconRow": 5,
+      "Family": "Vocal",
+      "Roles": [
+        "Lead"
+      ],
+      "Preset": "Cozy Oo Lead (Synth).json",
+      "Instrument": {
+        "Type": "WavetableSynth",
+        "Params": {
+          "attack": 0.045,
+          "decay": 0.3,
+          "sustain": 0.88,
+          "release": 0.22,
+          "mono": 1,
+          "glide": 0.0036902889,
+          "osc1/waveform": 0,
+          "osc1/pulseWidth": 0.5,
+          "osc1/octave": 0,
+          "osc1/detune": 0,
+          "osc2/waveform": 1,
+          "osc2/pulseWidth": 0.5,
+          "osc2/octave": 0,
+          "osc2/detune": 0,
+          "oscMix": 0.22,
+          "chorus/i": 0,
+          "chorus/ii": 1
+        }
+      },
+      "Effects": []
+    },
+    {
+      "Id": "459d627c-7243-44c2-ae7d-113ce940d03f",
+      "Name": "Fantasia",
+      "Volume": 0.38000038,
+      "Pan": 0,
+      "Muted": false,
+      "Solo": false,
+      "IconCol": 0,
+      "IconRow": 4,
+      "Family": "Synth",
+      "Roles": [
+        "Texture"
+      ],
+      "Palette": "General User",
+      "Preset": "General User - Halo Pad.json",
+      "Instrument": {
+        "Type": "SoundFontSynth",
+        "Params": {
+          "modulation": 0,
+          "expression": 1,
+          "tune": 0
+        },
+        "SoundFontName": "~/General User v1.472.sf2",
+        "SoundFontPreset": 88,
+        "SoundFontBank": 0
+      },
+      "Effects": []
+    },
+    {
+      "Id": "91ab9d50-4ed0-4e3f-a5bd-b8def1b173d2",
+      "Name": "Pick Bass",
+      "Volume": 0.65,
+      "Pan": 0,
+      "Muted": false,
+      "Solo": false,
+      "IconCol": 0,
+      "IconRow": 3,
+      "Family": "Guitar",
+      "Roles": [
+        "Bass"
+      ],
+      "Preset": "Pick Bass.json",
+      "Instrument": {
+        "Type": "FmSynth",
+        "Params": {
+          "attack": 0,
+          "decay": 0,
+          "sustain": 1,
+          "release": 0,
+          "mono": 1,
+          "algorithm": 4,
+          "feedback": 0.14,
+          "op1/ratio": 2,
+          "op2/ratio": 1,
+          "op3/ratio": 4,
+          "op4/ratio": 0.5,
+          "op1/level": 0.3,
+          "op2/level": 0.52,
+          "op3/level": 0.26,
+          "op4/level": 0.95,
+          "op1/detune": 0,
+          "op2/detune": 0,
+          "op3/detune": 0,
+          "op4/detune": 0,
+          "op1/attack": 0.003,
+          "op2/attack": 0.003,
+          "op3/attack": 0.003,
+          "op4/attack": 0.003,
+          "op1/decay": 0.08,
+          "op2/decay": 0.3,
+          "op3/decay": 0.04,
+          "op4/decay": 0.6,
+          "op1/sustain": 0,
+          "op2/sustain": 0.12,
+          "op3/sustain": 0,
+          "op4/sustain": 0.24,
+          "op1/release": 0.08,
+          "op2/release": 0.08,
+          "op3/release": 0.08,
+          "op4/release": 0.08,
+          "op1/fade": 0,
+          "op2/fade": 0,
+          "op3/fade": 0,
+          "op4/fade": 0,
+          "op1/rateScale": 0,
+          "op2/rateScale": 0,
+          "op3/rateScale": 0,
+          "op4/rateScale": 0,
+          "vibrato/depth": 0,
+          "vibrato/rate": 5,
+          "vibrato/delay": 0.1,
+          "dacCrunch": 0,
+          "volume": 1
+        }
+      },
+      "Effects": []
+    },
+    {
+      "Id": "1473d3f3-db37-49ab-977a-9ac640e8517f",
+      "Name": "Drum Machine",
+      "Volume": 0.29000005,
+      "Pan": 0,
+      "Muted": false,
+      "Solo": false,
+      "IconCol": 1,
+      "IconRow": 7,
+      "Family": "Synth",
+      "Instrument": {
+        "Type": "Trommel",
+        "TrommelKits": [
+          [
+            {
+              "Pitch": 36,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 37,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 38,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 39,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 40,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 41,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 42,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 43,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 44,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 45,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 46,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 47,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 48,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 49,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 50,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 51,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            }
+          ],
+          [
+            {
+              "Pitch": 36,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 37,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 38,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 39,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 40,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 41,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 42,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 43,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 44,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 45,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 46,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 47,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 48,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 49,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 50,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 51,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            }
+          ],
+          [
+            {
+              "Pitch": 36,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 37,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 38,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 39,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 40,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 41,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 42,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 43,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 44,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 45,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 46,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 47,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 48,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 49,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 50,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 51,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            }
+          ],
+          [
+            {
+              "Pitch": 36,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 37,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 38,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 39,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 40,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 41,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 42,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 43,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 44,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 45,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 46,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 47,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 48,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 49,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 50,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            },
+            {
+              "Pitch": 51,
+              "StartSample": 0,
+              "EndSample": 0,
+              "LoopSample": 0
+            }
+          ]
+        ],
+        "Params": {
+          "pad/36/choke": 0,
+          "pad/37/choke": 0,
+          "pad/38/choke": 0,
+          "pad/39/choke": 0,
+          "pad/40/choke": 0,
+          "pad/41/choke": 0,
+          "pad/42/choke": 0,
+          "pad/43/choke": 0,
+          "pad/44/choke": 0,
+          "pad/45/choke": 0,
+          "pad/46/choke": 0,
+          "pad/47/choke": 0,
+          "pad/48/choke": 0,
+          "pad/49/choke": 0,
+          "pad/50/choke": 0,
+          "pad/51/choke": 0,
+          "machine": 0,
+          "tr808/pad/36/voice": -2,
+          "tr808/pad/36/slot": 0,
+          "tr808/pad/36/level": 0.8,
+          "tr808/pad/36/tune": 0,
+          "tr808/pad/36/decay": 0.5,
+          "tr808/pad/36/tone": 0.5,
+          "tr808/pad/36/shape": 0.5,
+          "tr808/pad/36/pan": 0,
+          "tr808/pad/37/voice": -2,
+          "tr808/pad/37/slot": 1,
+          "tr808/pad/37/level": 0.8,
+          "tr808/pad/37/tune": 0,
+          "tr808/pad/37/decay": 0.5,
+          "tr808/pad/37/tone": 0.5,
+          "tr808/pad/37/shape": 0.5,
+          "tr808/pad/37/pan": 0,
+          "tr808/pad/38/voice": -2,
+          "tr808/pad/38/slot": 2,
+          "tr808/pad/38/level": 0.8,
+          "tr808/pad/38/tune": 0,
+          "tr808/pad/38/decay": 0.5,
+          "tr808/pad/38/tone": 0.5,
+          "tr808/pad/38/shape": 0.5,
+          "tr808/pad/38/pan": 0,
+          "tr808/pad/39/voice": -2,
+          "tr808/pad/39/slot": 3,
+          "tr808/pad/39/level": 0.8,
+          "tr808/pad/39/tune": 0,
+          "tr808/pad/39/decay": 0.5,
+          "tr808/pad/39/tone": 0.5,
+          "tr808/pad/39/shape": 0.5,
+          "tr808/pad/39/pan": 0,
+          "tr808/pad/40/voice": -2,
+          "tr808/pad/40/slot": 4,
+          "tr808/pad/40/level": 0.8,
+          "tr808/pad/40/tune": 0,
+          "tr808/pad/40/decay": 1,
+          "tr808/pad/40/tone": 0.5,
+          "tr808/pad/40/shape": 0.5,
+          "tr808/pad/40/pan": 0,
+          "tr808/pad/41/voice": -2,
+          "tr808/pad/41/slot": 5,
+          "tr808/pad/41/level": 0.8,
+          "tr808/pad/41/tune": 0,
+          "tr808/pad/41/decay": 0.5,
+          "tr808/pad/41/tone": 0.605,
+          "tr808/pad/41/shape": 0,
+          "tr808/pad/41/pan": 0,
+          "tr808/pad/42/voice": -2,
+          "tr808/pad/42/slot": 6,
+          "tr808/pad/42/level": 0.155,
+          "tr808/pad/42/tune": 0,
+          "tr808/pad/42/decay": 1,
+          "tr808/pad/42/tone": 0.645,
+          "tr808/pad/42/shape": 0.5,
+          "tr808/pad/42/pan": 0,
+          "tr808/pad/43/voice": -2,
+          "tr808/pad/43/slot": 7,
+          "tr808/pad/43/level": 0.8,
+          "tr808/pad/43/tune": 0,
+          "tr808/pad/43/decay": 0.5,
+          "tr808/pad/43/tone": 0.825,
+          "tr808/pad/43/shape": 0.55,
+          "tr808/pad/43/pan": 0,
+          "tr808/pad/44/voice": -2,
+          "tr808/pad/44/slot": 8,
+          "tr808/pad/44/level": 0.8,
+          "tr808/pad/44/tune": 0,
+          "tr808/pad/44/decay": 0.5,
+          "tr808/pad/44/tone": 0.5,
+          "tr808/pad/44/shape": 0.5,
+          "tr808/pad/44/pan": 0,
+          "tr808/pad/45/voice": -2,
+          "tr808/pad/45/slot": 9,
+          "tr808/pad/45/level": 0.8,
+          "tr808/pad/45/tune": 0,
+          "tr808/pad/45/decay": 0.215,
+          "tr808/pad/45/tone": 1,
+          "tr808/pad/45/shape": 0.5,
+          "tr808/pad/45/pan": 0,
+          "tr808/pad/46/voice": -2,
+          "tr808/pad/46/slot": 10,
+          "tr808/pad/46/level": 0.545,
+          "tr808/pad/46/tune": 0,
+          "tr808/pad/46/decay": 1,
+          "tr808/pad/46/tone": 0.535,
+          "tr808/pad/46/shape": 0.5,
+          "tr808/pad/46/pan": 0,
+          "tr808/pad/47/voice": -2,
+          "tr808/pad/47/slot": 11,
+          "tr808/pad/47/level": 0.8,
+          "tr808/pad/47/tune": 0,
+          "tr808/pad/47/decay": 0.5,
+          "tr808/pad/47/tone": 0.125,
+          "tr808/pad/47/shape": 0.5,
+          "tr808/pad/47/pan": 0,
+          "tr808/pad/48/voice": -2,
+          "tr808/pad/48/slot": 12,
+          "tr808/pad/48/level": 0.515,
+          "tr808/pad/48/tune": 0,
+          "tr808/pad/48/decay": 0.5,
+          "tr808/pad/48/tone": 0.5,
+          "tr808/pad/48/shape": 0.5,
+          "tr808/pad/48/pan": 0,
+          "tr808/pad/49/voice": -2,
+          "tr808/pad/49/slot": 13,
+          "tr808/pad/49/level": 0.8,
+          "tr808/pad/49/tune": 0,
+          "tr808/pad/49/decay": 0.5,
+          "tr808/pad/49/tone": 0.5,
+          "tr808/pad/49/shape": 0.5,
+          "tr808/pad/49/pan": 0,
+          "tr808/pad/50/voice": -2,
+          "tr808/pad/50/slot": 14,
+          "tr808/pad/50/level": 0.8,
+          "tr808/pad/50/tune": 0,
+          "tr808/pad/50/decay": 0.5,
+          "tr808/pad/50/tone": 0.5,
+          "tr808/pad/50/shape": 0.5,
+          "tr808/pad/50/pan": 0,
+          "tr808/pad/51/voice": -2,
+          "tr808/pad/51/slot": 15,
+          "tr808/pad/51/level": 0.8,
+          "tr808/pad/51/tune": 0,
+          "tr808/pad/51/decay": 0.5,
+          "tr808/pad/51/tone": 1,
+          "tr808/pad/51/shape": 0.5,
+          "tr808/pad/51/pan": 0,
+          "tr909/pad/36/voice": -2,
+          "tr909/pad/36/slot": 0,
+          "tr909/pad/36/level": 0.8,
+          "tr909/pad/36/tune": 0,
+          "tr909/pad/36/decay": 0.5,
+          "tr909/pad/36/tone": 0.5,
+          "tr909/pad/36/shape": 0.5,
+          "tr909/pad/36/pan": 0,
+          "tr909/pad/37/voice": -2,
+          "tr909/pad/37/slot": 1,
+          "tr909/pad/37/level": 0.8,
+          "tr909/pad/37/tune": 0,
+          "tr909/pad/37/decay": 0.5,
+          "tr909/pad/37/tone": 0.5,
+          "tr909/pad/37/shape": 0.5,
+          "tr909/pad/37/pan": 0,
+          "tr909/pad/38/voice": -2,
+          "tr909/pad/38/slot": 2,
+          "tr909/pad/38/level": 0.8,
+          "tr909/pad/38/tune": 0,
+          "tr909/pad/38/decay": 0.5,
+          "tr909/pad/38/tone": 0.5,
+          "tr909/pad/38/shape": 0.5,
+          "tr909/pad/38/pan": 0,
+          "tr909/pad/39/voice": -2,
+          "tr909/pad/39/slot": 3,
+          "tr909/pad/39/level": 0.8,
+          "tr909/pad/39/tune": 0,
+          "tr909/pad/39/decay": 0.5,
+          "tr909/pad/39/tone": 0.5,
+          "tr909/pad/39/shape": 0.5,
+          "tr909/pad/39/pan": 0,
+          "tr909/pad/40/voice": -2,
+          "tr909/pad/40/slot": 4,
+          "tr909/pad/40/level": 0.8,
+          "tr909/pad/40/tune": 0,
+          "tr909/pad/40/decay": 1,
+          "tr909/pad/40/tone": 0.5,
+          "tr909/pad/40/shape": 0.5,
+          "tr909/pad/40/pan": 0,
+          "tr909/pad/41/voice": -2,
+          "tr909/pad/41/slot": 5,
+          "tr909/pad/41/level": 0.8,
+          "tr909/pad/41/tune": 0,
+          "tr909/pad/41/decay": 0.5,
+          "tr909/pad/41/tone": 0.605,
+          "tr909/pad/41/shape": 0,
+          "tr909/pad/41/pan": 0,
+          "tr909/pad/42/voice": -2,
+          "tr909/pad/42/slot": 6,
+          "tr909/pad/42/level": 0.8,
+          "tr909/pad/42/tune": 0,
+          "tr909/pad/42/decay": 0.5,
+          "tr909/pad/42/tone": 0.5,
+          "tr909/pad/42/shape": 0.5,
+          "tr909/pad/42/pan": 0,
+          "tr909/pad/43/voice": -2,
+          "tr909/pad/43/slot": 7,
+          "tr909/pad/43/level": 0.8,
+          "tr909/pad/43/tune": 0,
+          "tr909/pad/43/decay": 0.5,
+          "tr909/pad/43/tone": 0.825,
+          "tr909/pad/43/shape": 0.55,
+          "tr909/pad/43/pan": 0,
+          "tr909/pad/44/voice": -2,
+          "tr909/pad/44/slot": 8,
+          "tr909/pad/44/level": 0.8,
+          "tr909/pad/44/tune": 0,
+          "tr909/pad/44/decay": 0.5,
+          "tr909/pad/44/tone": 0.5,
+          "tr909/pad/44/shape": 0.5,
+          "tr909/pad/44/pan": 0,
+          "tr909/pad/45/voice": -2,
+          "tr909/pad/45/slot": 9,
+          "tr909/pad/45/level": 0.8,
+          "tr909/pad/45/tune": 0,
+          "tr909/pad/45/decay": 0.215,
+          "tr909/pad/45/tone": 1,
+          "tr909/pad/45/shape": 0.5,
+          "tr909/pad/45/pan": 0,
+          "tr909/pad/46/voice": -2,
+          "tr909/pad/46/slot": 10,
+          "tr909/pad/46/level": 0.8,
+          "tr909/pad/46/tune": 0,
+          "tr909/pad/46/decay": 0.5,
+          "tr909/pad/46/tone": 0.5,
+          "tr909/pad/46/shape": 0.5,
+          "tr909/pad/46/pan": 0,
+          "tr909/pad/47/voice": -2,
+          "tr909/pad/47/slot": 11,
+          "tr909/pad/47/level": 0.8,
+          "tr909/pad/47/tune": 0,
+          "tr909/pad/47/decay": 0.5,
+          "tr909/pad/47/tone": 0.125,
+          "tr909/pad/47/shape": 0.5,
+          "tr909/pad/47/pan": 0,
+          "tr909/pad/48/voice": -2,
+          "tr909/pad/48/slot": 12,
+          "tr909/pad/48/level": 0.515,
+          "tr909/pad/48/tune": 0,
+          "tr909/pad/48/decay": 0.5,
+          "tr909/pad/48/tone": 0.5,
+          "tr909/pad/48/shape": 0.5,
+          "tr909/pad/48/pan": 0,
+          "tr909/pad/49/voice": -2,
+          "tr909/pad/49/slot": 13,
+          "tr909/pad/49/level": 0.8,
+          "tr909/pad/49/tune": 0,
+          "tr909/pad/49/decay": 0.5,
+          "tr909/pad/49/tone": 0.5,
+          "tr909/pad/49/shape": 0.5,
+          "tr909/pad/49/pan": 0,
+          "tr909/pad/50/voice": -2,
+          "tr909/pad/50/slot": 14,
+          "tr909/pad/50/level": 0.8,
+          "tr909/pad/50/tune": 0,
+          "tr909/pad/50/decay": 0.5,
+          "tr909/pad/50/tone": 0.5,
+          "tr909/pad/50/shape": 0.5,
+          "tr909/pad/50/pan": 0,
+          "tr909/pad/51/voice": -2,
+          "tr909/pad/51/slot": 15,
+          "tr909/pad/51/level": 0.8,
+          "tr909/pad/51/tune": 0,
+          "tr909/pad/51/decay": 0.5,
+          "tr909/pad/51/tone": 0.5,
+          "tr909/pad/51/shape": 0.5,
+          "tr909/pad/51/pan": 0,
+          "sdsv/pad/36/voice": -2,
+          "sdsv/pad/36/slot": 0,
+          "sdsv/pad/36/level": 0.8,
+          "sdsv/pad/36/tune": 0,
+          "sdsv/pad/36/decay": 0.5,
+          "sdsv/pad/36/tone": 0.5,
+          "sdsv/pad/36/shape": 0.5,
+          "sdsv/pad/36/pan": 0,
+          "sdsv/pad/37/voice": -2,
+          "sdsv/pad/37/slot": 1,
+          "sdsv/pad/37/level": 0.8,
+          "sdsv/pad/37/tune": 0,
+          "sdsv/pad/37/decay": 0.5,
+          "sdsv/pad/37/tone": 0.5,
+          "sdsv/pad/37/shape": 0.5,
+          "sdsv/pad/37/pan": 0,
+          "sdsv/pad/38/voice": -2,
+          "sdsv/pad/38/slot": 2,
+          "sdsv/pad/38/level": 0.8,
+          "sdsv/pad/38/tune": 0,
+          "sdsv/pad/38/decay": 0.5,
+          "sdsv/pad/38/tone": 0.5,
+          "sdsv/pad/38/shape": 0.5,
+          "sdsv/pad/38/pan": 0,
+          "sdsv/pad/39/voice": -2,
+          "sdsv/pad/39/slot": 3,
+          "sdsv/pad/39/level": 0.8,
+          "sdsv/pad/39/tune": 0,
+          "sdsv/pad/39/decay": 0.5,
+          "sdsv/pad/39/tone": 0.5,
+          "sdsv/pad/39/shape": 0.5,
+          "sdsv/pad/39/pan": 0,
+          "sdsv/pad/40/voice": -2,
+          "sdsv/pad/40/slot": 4,
+          "sdsv/pad/40/level": 0.8,
+          "sdsv/pad/40/tune": 0,
+          "sdsv/pad/40/decay": 1,
+          "sdsv/pad/40/tone": 0.5,
+          "sdsv/pad/40/shape": 0.5,
+          "sdsv/pad/40/pan": 0,
+          "sdsv/pad/41/voice": -2,
+          "sdsv/pad/41/slot": 5,
+          "sdsv/pad/41/level": 0.8,
+          "sdsv/pad/41/tune": 0,
+          "sdsv/pad/41/decay": 0.5,
+          "sdsv/pad/41/tone": 0.605,
+          "sdsv/pad/41/shape": 0,
+          "sdsv/pad/41/pan": 0,
+          "sdsv/pad/42/voice": -2,
+          "sdsv/pad/42/slot": 6,
+          "sdsv/pad/42/level": 0.8,
+          "sdsv/pad/42/tune": 0,
+          "sdsv/pad/42/decay": 0.5,
+          "sdsv/pad/42/tone": 0.5,
+          "sdsv/pad/42/shape": 0.5,
+          "sdsv/pad/42/pan": 0,
+          "sdsv/pad/43/voice": -2,
+          "sdsv/pad/43/slot": 7,
+          "sdsv/pad/43/level": 0.8,
+          "sdsv/pad/43/tune": 0,
+          "sdsv/pad/43/decay": 0.5,
+          "sdsv/pad/43/tone": 0.825,
+          "sdsv/pad/43/shape": 0.55,
+          "sdsv/pad/43/pan": 0,
+          "sdsv/pad/44/voice": -2,
+          "sdsv/pad/44/slot": 8,
+          "sdsv/pad/44/level": 0.8,
+          "sdsv/pad/44/tune": 0,
+          "sdsv/pad/44/decay": 0.5,
+          "sdsv/pad/44/tone": 0.5,
+          "sdsv/pad/44/shape": 0.5,
+          "sdsv/pad/44/pan": 0,
+          "sdsv/pad/45/voice": -2,
+          "sdsv/pad/45/slot": 9,
+          "sdsv/pad/45/level": 0.8,
+          "sdsv/pad/45/tune": 0,
+          "sdsv/pad/45/decay": 0.215,
+          "sdsv/pad/45/tone": 1,
+          "sdsv/pad/45/shape": 0.5,
+          "sdsv/pad/45/pan": 0,
+          "sdsv/pad/46/voice": -2,
+          "sdsv/pad/46/slot": 10,
+          "sdsv/pad/46/level": 0.8,
+          "sdsv/pad/46/tune": 0,
+          "sdsv/pad/46/decay": 0.5,
+          "sdsv/pad/46/tone": 0.5,
+          "sdsv/pad/46/shape": 0.5,
+          "sdsv/pad/46/pan": 0,
+          "sdsv/pad/47/voice": -2,
+          "sdsv/pad/47/slot": 11,
+          "sdsv/pad/47/level": 0.8,
+          "sdsv/pad/47/tune": 0,
+          "sdsv/pad/47/decay": 0.5,
+          "sdsv/pad/47/tone": 0.125,
+          "sdsv/pad/47/shape": 0.5,
+          "sdsv/pad/47/pan": 0,
+          "sdsv/pad/48/voice": -2,
+          "sdsv/pad/48/slot": 12,
+          "sdsv/pad/48/level": 0.515,
+          "sdsv/pad/48/tune": 0,
+          "sdsv/pad/48/decay": 0.5,
+          "sdsv/pad/48/tone": 0.5,
+          "sdsv/pad/48/shape": 0.5,
+          "sdsv/pad/48/pan": 0,
+          "sdsv/pad/49/voice": -2,
+          "sdsv/pad/49/slot": 13,
+          "sdsv/pad/49/level": 0.8,
+          "sdsv/pad/49/tune": 0,
+          "sdsv/pad/49/decay": 0.5,
+          "sdsv/pad/49/tone": 0.5,
+          "sdsv/pad/49/shape": 0.5,
+          "sdsv/pad/49/pan": 0,
+          "sdsv/pad/50/voice": -2,
+          "sdsv/pad/50/slot": 14,
+          "sdsv/pad/50/level": 0.8,
+          "sdsv/pad/50/tune": 0,
+          "sdsv/pad/50/decay": 0.5,
+          "sdsv/pad/50/tone": 0.5,
+          "sdsv/pad/50/shape": 0.5,
+          "sdsv/pad/50/pan": 0,
+          "sdsv/pad/51/voice": -2,
+          "sdsv/pad/51/slot": 15,
+          "sdsv/pad/51/level": 0.8,
+          "sdsv/pad/51/tune": 0,
+          "sdsv/pad/51/decay": 0.5,
+          "sdsv/pad/51/tone": 0.5,
+          "sdsv/pad/51/shape": 0.5,
+          "sdsv/pad/51/pan": 0,
+          "cr78/pad/36/voice": -2,
+          "cr78/pad/36/slot": 0,
+          "cr78/pad/36/level": 0.8,
+          "cr78/pad/36/tune": 0,
+          "cr78/pad/36/decay": 0.5,
+          "cr78/pad/36/tone": 0.5,
+          "cr78/pad/36/shape": 0.5,
+          "cr78/pad/36/pan": 0,
+          "cr78/pad/37/voice": -2,
+          "cr78/pad/37/slot": 1,
+          "cr78/pad/37/level": 0.8,
+          "cr78/pad/37/tune": 0,
+          "cr78/pad/37/decay": 0.5,
+          "cr78/pad/37/tone": 0.5,
+          "cr78/pad/37/shape": 0.5,
+          "cr78/pad/37/pan": 0,
+          "cr78/pad/38/voice": -2,
+          "cr78/pad/38/slot": 2,
+          "cr78/pad/38/level": 0.8,
+          "cr78/pad/38/tune": 0,
+          "cr78/pad/38/decay": 0.5,
+          "cr78/pad/38/tone": 0.5,
+          "cr78/pad/38/shape": 0.5,
+          "cr78/pad/38/pan": 0,
+          "cr78/pad/39/voice": -2,
+          "cr78/pad/39/slot": 3,
+          "cr78/pad/39/level": 0.8,
+          "cr78/pad/39/tune": 0,
+          "cr78/pad/39/decay": 0.5,
+          "cr78/pad/39/tone": 0.5,
+          "cr78/pad/39/shape": 0.5,
+          "cr78/pad/39/pan": 0,
+          "cr78/pad/40/voice": -2,
+          "cr78/pad/40/slot": 4,
+          "cr78/pad/40/level": 0.8,
+          "cr78/pad/40/tune": 0,
+          "cr78/pad/40/decay": 1,
+          "cr78/pad/40/tone": 0.5,
+          "cr78/pad/40/shape": 0.5,
+          "cr78/pad/40/pan": 0,
+          "cr78/pad/41/voice": -2,
+          "cr78/pad/41/slot": 5,
+          "cr78/pad/41/level": 0.8,
+          "cr78/pad/41/tune": 0,
+          "cr78/pad/41/decay": 0.5,
+          "cr78/pad/41/tone": 0.605,
+          "cr78/pad/41/shape": 0,
+          "cr78/pad/41/pan": 0,
+          "cr78/pad/42/voice": -2,
+          "cr78/pad/42/slot": 6,
+          "cr78/pad/42/level": 0.8,
+          "cr78/pad/42/tune": 0,
+          "cr78/pad/42/decay": 0.5,
+          "cr78/pad/42/tone": 0.5,
+          "cr78/pad/42/shape": 0.5,
+          "cr78/pad/42/pan": 0,
+          "cr78/pad/43/voice": -2,
+          "cr78/pad/43/slot": 7,
+          "cr78/pad/43/level": 0.8,
+          "cr78/pad/43/tune": 0,
+          "cr78/pad/43/decay": 0.5,
+          "cr78/pad/43/tone": 0.825,
+          "cr78/pad/43/shape": 0.55,
+          "cr78/pad/43/pan": 0,
+          "cr78/pad/44/voice": -2,
+          "cr78/pad/44/slot": 8,
+          "cr78/pad/44/level": 0.8,
+          "cr78/pad/44/tune": 0,
+          "cr78/pad/44/decay": 0.5,
+          "cr78/pad/44/tone": 0.5,
+          "cr78/pad/44/shape": 0.5,
+          "cr78/pad/44/pan": 0,
+          "cr78/pad/45/voice": -2,
+          "cr78/pad/45/slot": 9,
+          "cr78/pad/45/level": 0.8,
+          "cr78/pad/45/tune": 0,
+          "cr78/pad/45/decay": 0.215,
+          "cr78/pad/45/tone": 1,
+          "cr78/pad/45/shape": 0.5,
+          "cr78/pad/45/pan": 0,
+          "cr78/pad/46/voice": -2,
+          "cr78/pad/46/slot": 10,
+          "cr78/pad/46/level": 0.8,
+          "cr78/pad/46/tune": 0,
+          "cr78/pad/46/decay": 0.5,
+          "cr78/pad/46/tone": 0.5,
+          "cr78/pad/46/shape": 0.5,
+          "cr78/pad/46/pan": 0,
+          "cr78/pad/47/voice": -2,
+          "cr78/pad/47/slot": 11,
+          "cr78/pad/47/level": 0.8,
+          "cr78/pad/47/tune": 0,
+          "cr78/pad/47/decay": 0.5,
+          "cr78/pad/47/tone": 0.125,
+          "cr78/pad/47/shape": 0.5,
+          "cr78/pad/47/pan": 0,
+          "cr78/pad/48/voice": -2,
+          "cr78/pad/48/slot": 12,
+          "cr78/pad/48/level": 0.515,
+          "cr78/pad/48/tune": 0,
+          "cr78/pad/48/decay": 0.5,
+          "cr78/pad/48/tone": 0.5,
+          "cr78/pad/48/shape": 0.5,
+          "cr78/pad/48/pan": 0,
+          "cr78/pad/49/voice": -2,
+          "cr78/pad/49/slot": 13,
+          "cr78/pad/49/level": 0.8,
+          "cr78/pad/49/tune": 0,
+          "cr78/pad/49/decay": 0.5,
+          "cr78/pad/49/tone": 0.5,
+          "cr78/pad/49/shape": 0.5,
+          "cr78/pad/49/pan": 0,
+          "cr78/pad/50/voice": -2,
+          "cr78/pad/50/slot": 14,
+          "cr78/pad/50/level": 0.8,
+          "cr78/pad/50/tune": 0,
+          "cr78/pad/50/decay": 0.5,
+          "cr78/pad/50/tone": 0.5,
+          "cr78/pad/50/shape": 0.5,
+          "cr78/pad/50/pan": 0,
+          "cr78/pad/51/voice": -2,
+          "cr78/pad/51/slot": 15,
+          "cr78/pad/51/level": 0.8,
+          "cr78/pad/51/tune": 0,
+          "cr78/pad/51/decay": 0.5,
+          "cr78/pad/51/tone": 0.5,
+          "cr78/pad/51/shape": 0.5,
+          "cr78/pad/51/pan": 0
+        }
+      },
+      "Effects": []
+    }
+  ],
+  "Buses": [
+    {
+      "Id": "305e91cb-df72-4ffd-914a-6cdc91fbb23f",
+      "Name": "Master",
+      "Volume": 0.8,
+      "Pan": 0,
+      "Muted": false,
+      "Solo": false,
+      "IconCol": 4,
+      "IconRow": 0,
+      "Family": "Synth",
+      "IsMasterBus": true,
+      "Effects": []
+    }
+  ],
+  "Chunks": [
+    {
+      "Id": "5d9b3997-6ced-4e07-9b64-3b1752fb6dd4",
+      "Name": "loop",
+      "ColorIndex": 0,
+      "LengthTicks": 0,
+      "Entries": [
+        {
+          "TrackIndex": 0,
+          "Pattern": {
+            "Name": "Recorded",
+            "IsDrum": false,
+            "IsChord": false,
+            "StartTick": 0,
+            "LengthTicks": 1536,
+            "Notes": [
+              {
+                "Tick": 0,
+                "Pitch": 50,
+                "Velocity": 100,
+                "Duration": 197
+              },
+              {
+                "Tick": 192,
+                "Pitch": 59,
+                "Velocity": 100,
+                "Duration": 94
+              },
+              {
+                "Tick": 192,
+                "Pitch": 62,
+                "Velocity": 100,
+                "Duration": 96
+              },
+              {
+                "Tick": 288,
+                "Pitch": 62,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 336,
+                "Pitch": 64,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 384,
+                "Pitch": 50,
+                "Velocity": 100,
+                "Duration": 195
+              },
+              {
+                "Tick": 576,
+                "Pitch": 60,
+                "Velocity": 100,
+                "Duration": 190
+              },
+              {
+                "Tick": 576,
+                "Pitch": 64,
+                "Velocity": 100,
+                "Duration": 192
+              },
+              {
+                "Tick": 768,
+                "Pitch": 50,
+                "Velocity": 100,
+                "Duration": 201
+              },
+              {
+                "Tick": 960,
+                "Pitch": 59,
+                "Velocity": 100,
+                "Duration": 88
+              },
+              {
+                "Tick": 960,
+                "Pitch": 62,
+                "Velocity": 100,
+                "Duration": 96
+              },
+              {
+                "Tick": 1008,
+                "Pitch": 57,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 1056,
+                "Pitch": 59,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 1056,
+                "Pitch": 62,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 1104,
+                "Pitch": 64,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 1152,
+                "Pitch": 50,
+                "Velocity": 100,
+                "Duration": 192
+              },
+              {
+                "Tick": 1344,
+                "Pitch": 64,
+                "Velocity": 100,
+                "Duration": 190
+              },
+              {
+                "Tick": 1344,
+                "Pitch": 60,
+                "Velocity": 100,
+                "Duration": 48
+              },
+              {
+                "Tick": 1392,
+                "Pitch": 60,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 1440,
+                "Pitch": 57,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 1488,
+                "Pitch": 55,
+                "Velocity": 100,
+                "Duration": 24
+              }
+            ],
+            "ColorIndex": 0
+          },
+          "StartTick": 0,
+          "LengthTicks": 3072,
+          "PlayStartOffsetTicks": 0,
+          "ColorIndex": 0
+        },
+        {
+          "TrackIndex": 4,
+          "Pattern": {
+            "Name": "Procedural",
+            "IsDrum": true,
+            "IsChord": false,
+            "StartTick": 0,
+            "LengthTicks": 1536,
+            "Notes": [
+              {
+                "Tick": 0,
+                "Pitch": 36,
+                "Velocity": 110,
+                "Duration": 24
+              },
+              {
+                "Tick": 96,
+                "Pitch": 44,
+                "Velocity": 41,
+                "Duration": 19
+              },
+              {
+                "Tick": 144,
+                "Pitch": 44,
+                "Velocity": 41,
+                "Duration": 21
+              },
+              {
+                "Tick": 192,
+                "Pitch": 38,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 240,
+                "Pitch": 44,
+                "Velocity": 36,
+                "Duration": 24
+              },
+              {
+                "Tick": 384,
+                "Pitch": 36,
+                "Velocity": 110,
+                "Duration": 24
+              },
+              {
+                "Tick": 480,
+                "Pitch": 44,
+                "Velocity": 41,
+                "Duration": 15
+              },
+              {
+                "Tick": 528,
+                "Pitch": 37,
+                "Velocity": 68,
+                "Duration": 13
+              },
+              {
+                "Tick": 576,
+                "Pitch": 38,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 624,
+                "Pitch": 44,
+                "Velocity": 41,
+                "Duration": 24
+              },
+              {
+                "Tick": 768,
+                "Pitch": 36,
+                "Velocity": 110,
+                "Duration": 24
+              },
+              {
+                "Tick": 864,
+                "Pitch": 44,
+                "Velocity": 41,
+                "Duration": 17
+              },
+              {
+                "Tick": 960,
+                "Pitch": 38,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 1008,
+                "Pitch": 37,
+                "Velocity": 41,
+                "Duration": 19
+              },
+              {
+                "Tick": 1104,
+                "Pitch": 41,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 1152,
+                "Pitch": 36,
+                "Velocity": 110,
+                "Duration": 24
+              },
+              {
+                "Tick": 1344,
+                "Pitch": 38,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 1440,
+                "Pitch": 44,
+                "Velocity": 61,
+                "Duration": 24
+              }
+            ],
+            "ColorIndex": 2
+          },
+          "StartTick": 0,
+          "LengthTicks": 3072,
+          "PlayStartOffsetTicks": 0,
+          "ColorIndex": 0
+        },
+        {
+          "TrackIndex": 1,
+          "Pattern": {
+            "Name": "Recorded",
+            "IsDrum": false,
+            "IsChord": false,
+            "StartTick": 0,
+            "LengthTicks": 3072,
+            "Notes": [
+              {
+                "Tick": 96,
+                "Pitch": 67,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 192,
+                "Pitch": 74,
+                "Velocity": 100,
+                "Duration": 26
+              },
+              {
+                "Tick": 240,
+                "Pitch": 76,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 288,
+                "Pitch": 74,
+                "Velocity": 100,
+                "Duration": 34
+              },
+              {
+                "Tick": 336,
+                "Pitch": 71,
+                "Velocity": 100,
+                "Duration": 30
+              },
+              {
+                "Tick": 384,
+                "Pitch": 69,
+                "Velocity": 100,
+                "Duration": 28
+              },
+              {
+                "Tick": 672,
+                "Pitch": 69,
+                "Velocity": 100,
+                "Duration": 28
+              },
+              {
+                "Tick": 720,
+                "Pitch": 71,
+                "Velocity": 100,
+                "Duration": 26
+              },
+              {
+                "Tick": 768,
+                "Pitch": 72,
+                "Velocity": 100,
+                "Duration": 28
+              },
+              {
+                "Tick": 1056,
+                "Pitch": 69,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 1104,
+                "Pitch": 67,
+                "Velocity": 100,
+                "Duration": 28
+              },
+              {
+                "Tick": 1152,
+                "Pitch": 69,
+                "Velocity": 100,
+                "Duration": 26
+              },
+              {
+                "Tick": 1200,
+                "Pitch": 71,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 1632,
+                "Pitch": 67,
+                "Velocity": 100,
+                "Duration": 28
+              },
+              {
+                "Tick": 1728,
+                "Pitch": 74,
+                "Velocity": 100,
+                "Duration": 28
+              },
+              {
+                "Tick": 1776,
+                "Pitch": 76,
+                "Velocity": 100,
+                "Duration": 28
+              },
+              {
+                "Tick": 1824,
+                "Pitch": 74,
+                "Velocity": 100,
+                "Duration": 42
+              },
+              {
+                "Tick": 1872,
+                "Pitch": 71,
+                "Velocity": 100,
+                "Duration": 32
+              },
+              {
+                "Tick": 1920,
+                "Pitch": 72,
+                "Velocity": 100,
+                "Duration": 28
+              },
+              {
+                "Tick": 2208,
+                "Pitch": 69,
+                "Velocity": 100,
+                "Duration": 32
+              },
+              {
+                "Tick": 2256,
+                "Pitch": 71,
+                "Velocity": 100,
+                "Duration": 26
+              },
+              {
+                "Tick": 2304,
+                "Pitch": 72,
+                "Velocity": 100,
+                "Duration": 26
+              },
+              {
+                "Tick": 2592,
+                "Pitch": 69,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 2640,
+                "Pitch": 71,
+                "Velocity": 100,
+                "Duration": 40
+              },
+              {
+                "Tick": 2688,
+                "Pitch": 67,
+                "Velocity": 100,
+                "Duration": 26
+              }
+            ],
+            "ColorIndex": 3
+          },
+          "StartTick": 0,
+          "LengthTicks": 3072,
+          "PlayStartOffsetTicks": 0,
+          "ColorIndex": 0
+        },
+        {
+          "TrackIndex": 3,
+          "Pattern": {
+            "Name": "Recorded",
+            "IsDrum": false,
+            "IsChord": false,
+            "StartTick": 0,
+            "LengthTicks": 3072,
+            "Notes": [
+              {
+                "Tick": 96,
+                "Pitch": 50,
+                "Velocity": 100,
+                "Duration": 57
+              },
+              {
+                "Tick": 192,
+                "Pitch": 50,
+                "Velocity": 100,
+                "Duration": 107
+              },
+              {
+                "Tick": 480,
+                "Pitch": 50,
+                "Velocity": 100,
+                "Duration": 76
+              },
+              {
+                "Tick": 864,
+                "Pitch": 50,
+                "Velocity": 100,
+                "Duration": 44
+              },
+              {
+                "Tick": 960,
+                "Pitch": 50,
+                "Velocity": 100,
+                "Duration": 99
+              },
+              {
+                "Tick": 1248,
+                "Pitch": 43,
+                "Velocity": 100,
+                "Duration": 105
+              },
+              {
+                "Tick": 1632,
+                "Pitch": 50,
+                "Velocity": 100,
+                "Duration": 57
+              },
+              {
+                "Tick": 1728,
+                "Pitch": 50,
+                "Velocity": 100,
+                "Duration": 97
+              },
+              {
+                "Tick": 2016,
+                "Pitch": 50,
+                "Velocity": 100,
+                "Duration": 95
+              },
+              {
+                "Tick": 2400,
+                "Pitch": 43,
+                "Velocity": 100,
+                "Duration": 63
+              },
+              {
+                "Tick": 2496,
+                "Pitch": 43,
+                "Velocity": 100,
+                "Duration": 107
+              },
+              {
+                "Tick": 2784,
+                "Pitch": 43,
+                "Velocity": 100,
+                "Duration": 103
+              },
+              {
+                "Tick": 2880,
+                "Pitch": 38,
+                "Velocity": 100,
+                "Duration": 192
+              }
+            ],
+            "ColorIndex": 3
+          },
+          "StartTick": 0,
+          "LengthTicks": 3072,
+          "PlayStartOffsetTicks": 0,
+          "ColorIndex": 0
+        },
+        {
+          "TrackIndex": 2,
+          "Pattern": {
+            "Name": "Recorded",
+            "IsDrum": false,
+            "IsChord": false,
+            "StartTick": 0,
+            "LengthTicks": 3072,
+            "Notes": [
+              {
+                "Tick": 0,
+                "Pitch": 50,
+                "Velocity": 100,
+                "Duration": 544
+              },
+              {
+                "Tick": 0,
+                "Pitch": 59,
+                "Velocity": 100,
+                "Duration": 543
+              },
+              {
+                "Tick": 576,
+                "Pitch": 62,
+                "Velocity": 100,
+                "Duration": 191
+              },
+              {
+                "Tick": 768,
+                "Pitch": 52,
+                "Velocity": 100,
+                "Duration": 556
+              },
+              {
+                "Tick": 768,
+                "Pitch": 60,
+                "Velocity": 100,
+                "Duration": 551
+              },
+              {
+                "Tick": 1344,
+                "Pitch": 62,
+                "Velocity": 100,
+                "Duration": 195
+              },
+              {
+                "Tick": 1536,
+                "Pitch": 50,
+                "Velocity": 100,
+                "Duration": 568
+              },
+              {
+                "Tick": 1536,
+                "Pitch": 59,
+                "Velocity": 100,
+                "Duration": 566
+              },
+              {
+                "Tick": 2112,
+                "Pitch": 62,
+                "Velocity": 100,
+                "Duration": 182
+              },
+              {
+                "Tick": 2304,
+                "Pitch": 48,
+                "Velocity": 100,
+                "Duration": 754
+              },
+              {
+                "Tick": 2304,
+                "Pitch": 52,
+                "Velocity": 100,
+                "Duration": 746
+              }
+            ],
+            "ColorIndex": 4
+          },
+          "StartTick": 0,
+          "LengthTicks": 3072,
+          "PlayStartOffsetTicks": 0,
+          "ColorIndex": 0
+        }
+      ]
+    },
+    {
+      "Id": "4f96d85a-8fc4-4942-bdfa-2a6a8a1b31a6",
+      "Name": "bridge",
+      "ColorIndex": 0,
+      "LengthTicks": 0,
+      "Entries": [
+        {
+          "TrackIndex": 4,
+          "Pattern": {
+            "Name": "Procedural",
+            "IsDrum": true,
+            "IsChord": false,
+            "StartTick": 0,
+            "LengthTicks": 1536,
+            "Notes": [
+              {
+                "Tick": 0,
+                "Pitch": 36,
+                "Velocity": 110,
+                "Duration": 24
+              },
+              {
+                "Tick": 0,
+                "Pitch": 42,
+                "Velocity": 75,
+                "Duration": 24
+              },
+              {
+                "Tick": 96,
+                "Pitch": 44,
+                "Velocity": 41,
+                "Duration": 19
+              },
+              {
+                "Tick": 96,
+                "Pitch": 42,
+                "Velocity": 75,
+                "Duration": 24
+              },
+              {
+                "Tick": 144,
+                "Pitch": 44,
+                "Velocity": 41,
+                "Duration": 21
+              },
+              {
+                "Tick": 192,
+                "Pitch": 42,
+                "Velocity": 75,
+                "Duration": 24
+              },
+              {
+                "Tick": 192,
+                "Pitch": 38,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 240,
+                "Pitch": 44,
+                "Velocity": 36,
+                "Duration": 24
+              },
+              {
+                "Tick": 288,
+                "Pitch": 42,
+                "Velocity": 75,
+                "Duration": 24
+              },
+              {
+                "Tick": 384,
+                "Pitch": 36,
+                "Velocity": 110,
+                "Duration": 24
+              },
+              {
+                "Tick": 384,
+                "Pitch": 42,
+                "Velocity": 75,
+                "Duration": 24
+              },
+              {
+                "Tick": 480,
+                "Pitch": 44,
+                "Velocity": 41,
+                "Duration": 15
+              },
+              {
+                "Tick": 480,
+                "Pitch": 42,
+                "Velocity": 75,
+                "Duration": 24
+              },
+              {
+                "Tick": 528,
+                "Pitch": 37,
+                "Velocity": 68,
+                "Duration": 13
+              },
+              {
+                "Tick": 576,
+                "Pitch": 38,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 576,
+                "Pitch": 42,
+                "Velocity": 75,
+                "Duration": 24
+              },
+              {
+                "Tick": 624,
+                "Pitch": 44,
+                "Velocity": 41,
+                "Duration": 24
+              },
+              {
+                "Tick": 672,
+                "Pitch": 42,
+                "Velocity": 75,
+                "Duration": 24
+              },
+              {
+                "Tick": 768,
+                "Pitch": 42,
+                "Velocity": 75,
+                "Duration": 24
+              },
+              {
+                "Tick": 768,
+                "Pitch": 36,
+                "Velocity": 110,
+                "Duration": 24
+              },
+              {
+                "Tick": 864,
+                "Pitch": 42,
+                "Velocity": 75,
+                "Duration": 24
+              },
+              {
+                "Tick": 864,
+                "Pitch": 44,
+                "Velocity": 41,
+                "Duration": 17
+              },
+              {
+                "Tick": 960,
+                "Pitch": 42,
+                "Velocity": 75,
+                "Duration": 24
+              },
+              {
+                "Tick": 960,
+                "Pitch": 38,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 1008,
+                "Pitch": 37,
+                "Velocity": 41,
+                "Duration": 19
+              },
+              {
+                "Tick": 1056,
+                "Pitch": 42,
+                "Velocity": 75,
+                "Duration": 24
+              },
+              {
+                "Tick": 1152,
+                "Pitch": 42,
+                "Velocity": 75,
+                "Duration": 24
+              },
+              {
+                "Tick": 1152,
+                "Pitch": 36,
+                "Velocity": 110,
+                "Duration": 24
+              },
+              {
+                "Tick": 1248,
+                "Pitch": 42,
+                "Velocity": 75,
+                "Duration": 24
+              },
+              {
+                "Tick": 1344,
+                "Pitch": 38,
+                "Velocity": 100,
+                "Duration": 24
+              },
+              {
+                "Tick": 1344,
+                "Pitch": 42,
+                "Velocity": 75,
+                "Duration": 24
+              },
+              {
+                "Tick": 1440,
+                "Pitch": 42,
+                "Velocity": 75,
+                "Duration": 24
+              },
+              {
+                "Tick": 1440,
+                "Pitch": 44,
+                "Velocity": 61,
+                "Duration": 24
+              }
+            ],
+            "ColorIndex": 2
+          },
+          "StartTick": 0,
+          "LengthTicks": 3072,
+          "PlayStartOffsetTicks": 0,
+          "ColorIndex": 0
+        }
+      ]
+    }
+  ],
+  "Timeline": {
+    "Placements": []
+  },
+  "ScaleRoot": 2,
+  "ScaleType": "Dorian",
+  "ScaleLocked": true,
+  "TrackViewTabColor": 0,
+  "LoopEnabled": true,
+  "LoopEndTick": 3072,
+  "PaletteFilter": "General User"
+}

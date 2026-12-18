@@ -1,0 +1,159 @@
+{
+  "Name": "Mix",
+  "Tempo": 120,
+  "PPQN": 96,
+  "BeatsPerBar": 4,
+  "BeatUnit": 4,
+  "ActiveChunkIndex": 0,
+  "SelectedTrackIndex": -1,
+  "SelectedBusIndex": 0,
+  "EditorSession": {
+    "ChunkTab": 0,
+    "EditorTab": 1,
+    "FocusedPanel": 5
+  },
+  "Tracks": [],
+  "Buses": [
+    {
+      "Id": "55eae40e-e78b-4b1b-97e6-08a1c2d01780",
+      "Name": "Master",
+      "Volume": 0.8,
+      "Pan": 0,
+      "Muted": false,
+      "Solo": false,
+      "IconCol": 7,
+      "IconRow": 0,
+      "Family": "Synth",
+      "IsMasterBus": true,
+      "Effects": [
+        {
+          "Type": "Filter",
+          "Params": {
+            "enabled": 1,
+            "mix": 1,
+            "type": 0,
+            "cutoff": 259.67606,
+            "resonance": 1.5979602,
+            "envelope/amount": 0,
+            "envelope/attack": 0.25,
+            "envelope/release": 0.1,
+            "lfo/rate": 1,
+            "lfo/depth": 0,
+            "lfo/waveform": 0,
+            "lfo/sync": 0,
+            "lfo/syncDivision": 5
+          }
+        },
+        {
+          "Type": "Reverb",
+          "Params": {
+            "enabled": 1,
+            "mix": 0.304,
+            "algorithm": 1,
+            "roomSize": 0.7,
+            "damping": 0.5
+          }
+        },
+        {
+          "Type": "EQ",
+          "Params": {
+            "enabled": 1,
+            "low/freq": 200,
+            "low/gain": -8.72093,
+            "mid/freq": 1000,
+            "mid/gain": 0,
+            "mid/q": 1,
+            "high/freq": 6000,
+            "high/gain": -10.813953
+          }
+        }
+      ]
+    }
+  ],
+  "Chunks": [
+    {
+      "Id": "9d95a6a8-1469-4eab-8fe3-2a7b49f9fa40",
+      "Name": "Chunk 1",
+      "ColorIndex": 0,
+      "LengthTicks": 0,
+      "Entries": []
+    }
+  ],
+  "Timeline": {
+    "Placements": []
+  },
+  "TrackViewTabColor": 0,
+  "GameParameters": [
+    {
+      "Id": "23bc3c99-988e-4658-a911-a47d79fb34df",
+      "Name": "underwater",
+      "Default": 0,
+      "Seek": 1,
+      "Mappings": [
+        {
+          "Target": "55eae40e-e78b-4b1b-97e6-08a1c2d01780/fx/Filter/cutoff",
+          "Min": 20000,
+          "Max": 357.39713,
+          "Points": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "Target": "55eae40e-e78b-4b1b-97e6-08a1c2d01780/fx/Filter/resonance",
+          "Min": 0.5,
+          "Max": 1.3194875,
+          "Points": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "e0979a3a-e431-4c6c-879a-b4366f9200e2",
+      "Name": "headphones",
+      "Default": 0,
+      "Seek": 1,
+      "Mappings": [
+        {
+          "Target": "55eae40e-e78b-4b1b-97e6-08a1c2d01780/fx/Reverb/mix",
+          "Min": 0.2650005,
+          "Max": 0,
+          "Points": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "Target": "55eae40e-e78b-4b1b-97e6-08a1c2d01780/fx/EQ/low/gain",
+          "Min": -7.6800036,
+          "Max": 0,
+          "Points": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "Target": "55eae40e-e78b-4b1b-97e6-08a1c2d01780/fx/EQ/high/gain",
+          "Min": -12,
+          "Max": 0,
+          "Points": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

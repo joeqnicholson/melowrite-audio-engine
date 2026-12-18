@@ -1,0 +1,273 @@
+{
+  "Name": "gameover",
+  "Tempo": 66,
+  "PPQN": 96,
+  "BeatsPerBar": 4,
+  "BeatUnit": 4,
+  "ActiveChunkIndex": 0,
+  "SelectedTrackIndex": 1,
+  "EditorSession": {
+    "ChunkTab": 0,
+    "EditorTab": 0,
+    "FocusedPanel": 3,
+    "Selection": {
+      "ChunkIndex": 0,
+      "EntryIndex": 1,
+      "StartTick": 0
+    }
+  },
+  "Tracks": [
+    {
+      "Id": "3bda7407-c7ae-47f6-9692-26db1e9f49f8",
+      "Name": "Celeste",
+      "Volume": 1,
+      "Pan": 0,
+      "Muted": false,
+      "Solo": false,
+      "IconCol": 3,
+      "IconRow": 4,
+      "Family": "Mallet",
+      "Roles": [
+        "Chords"
+      ],
+      "Palette": "General User",
+      "SendA": 0.21,
+      "Instrument": {
+        "Type": "SoundFontSynth",
+        "Params": {
+          "modulation": 0,
+          "expression": 1,
+          "tune": 0
+        },
+        "SoundFontName": "General User v1.472.sf2",
+        "SoundFontPreset": 8,
+        "SoundFontBank": 0
+      },
+      "Effects": [
+        {
+          "Type": "Delay",
+          "Params": {
+            "enabled": 1,
+            "mix": 0.49499992,
+            "interval": 469.40002,
+            "decayTime": 2242.5,
+            "pingPong": 0,
+            "dampingFreq": 5285.5483,
+            "sync": 0,
+            "syncDivision": 3
+          }
+        },
+        {
+          "Type": "EQ",
+          "Params": {
+            "enabled": 1,
+            "low/freq": 200,
+            "low/gain": -5.930231,
+            "mid/freq": 2257.6758,
+            "mid/gain": 3.8372097,
+            "mid/q": 1,
+            "high/freq": 6000,
+            "high/gain": 0
+          }
+        }
+      ]
+    },
+    {
+      "Id": "8161aba0-ecb4-4f8c-9c46-f8a885e13b8d",
+      "Name": "Music Box",
+      "Volume": 1,
+      "Pan": -0.3899994,
+      "Muted": false,
+      "Solo": false,
+      "IconCol": 3,
+      "IconRow": 4,
+      "Family": "Mallet",
+      "Roles": [
+        "Chords"
+      ],
+      "Palette": "General User",
+      "SendA": 0.26999998,
+      "Instrument": {
+        "Type": "SoundFontSynth",
+        "Params": {
+          "modulation": 0,
+          "expression": 1,
+          "tune": 0
+        },
+        "SoundFontName": "General User v1.472.sf2",
+        "SoundFontPreset": 10,
+        "SoundFontBank": 0
+      },
+      "Effects": []
+    }
+  ],
+  "Buses": [
+    {
+      "Id": "bfb5b7cb-449a-4b91-9e34-9192e867cb29",
+      "Name": "Master",
+      "Volume": 0.8,
+      "Pan": 0,
+      "Muted": false,
+      "Solo": false,
+      "IconCol": 7,
+      "IconRow": 0,
+      "Family": "Synth",
+      "IsMasterBus": true,
+      "Effects": []
+    },
+    {
+      "Id": "8159861f-2a85-4da9-a5bd-3d4fb7c6f6c9",
+      "Name": "Bus A",
+      "Volume": 1,
+      "Pan": 0,
+      "Muted": false,
+      "Solo": false,
+      "IconCol": 2,
+      "IconRow": 0,
+      "Family": "Synth",
+      "Effects": [
+        {
+          "Type": "ConvolutionReverb",
+          "Params": {
+            "enabled": 1,
+            "mix": 1,
+            "volume": 0.7900002
+          },
+          "IrName": "PS1 Church.wav"
+        }
+      ]
+    }
+  ],
+  "Chunks": [
+    {
+      "Id": "98a606f9-b940-4d24-b08c-916861e97610",
+      "Name": "loop",
+      "ColorIndex": 0,
+      "LengthTicks": 0,
+      "Entries": [
+        {
+          "TrackIndex": 0,
+          "Pattern": {
+            "Name": "Recorded",
+            "IsDrum": false,
+            "IsChord": false,
+            "StartTick": 0,
+            "LengthTicks": 1536,
+            "Notes": [
+              {
+                "Tick": 48,
+                "Pitch": 57,
+                "Velocity": 100,
+                "Duration": 14
+              },
+              {
+                "Tick": 72,
+                "Pitch": 59,
+                "Velocity": 100,
+                "Duration": 15
+              },
+              {
+                "Tick": 96,
+                "Pitch": 64,
+                "Velocity": 100,
+                "Duration": 12
+              },
+              {
+                "Tick": 432,
+                "Pitch": 57,
+                "Velocity": 100,
+                "Duration": 8
+              },
+              {
+                "Tick": 456,
+                "Pitch": 53,
+                "Velocity": 100,
+                "Duration": 14
+              },
+              {
+                "Tick": 480,
+                "Pitch": 52,
+                "Velocity": 100,
+                "Duration": 10
+              }
+            ],
+            "ColorIndex": 0
+          },
+          "StartTick": 0,
+          "LengthTicks": 768,
+          "PlayStartOffsetTicks": 0,
+          "ColorIndex": 0
+        },
+        {
+          "TrackIndex": 1,
+          "Pattern": {
+            "Name": "Recorded",
+            "IsDrum": false,
+            "IsChord": false,
+            "StartTick": 0,
+            "LengthTicks": 1536,
+            "Notes": [
+              {
+                "Tick": 0,
+                "Pitch": 55,
+                "Velocity": 100,
+                "Duration": 62
+              },
+              {
+                "Tick": 72,
+                "Pitch": 59,
+                "Velocity": 100,
+                "Duration": 78
+              },
+              {
+                "Tick": 144,
+                "Pitch": 62,
+                "Velocity": 100,
+                "Duration": 46
+              },
+              {
+                "Tick": 192,
+                "Pitch": 64,
+                "Velocity": 100,
+                "Duration": 71
+              },
+              {
+                "Tick": 264,
+                "Pitch": 62,
+                "Velocity": 100,
+                "Duration": 69
+              },
+              {
+                "Tick": 336,
+                "Pitch": 57,
+                "Velocity": 100,
+                "Duration": 49
+              },
+              {
+                "Tick": 384,
+                "Pitch": 59,
+                "Velocity": 100,
+                "Duration": 372
+              }
+            ],
+            "ColorIndex": 1
+          },
+          "StartTick": 0,
+          "LengthTicks": 768,
+          "PlayStartOffsetTicks": 0,
+          "ColorIndex": 0
+        }
+      ]
+    }
+  ],
+  "Timeline": {
+    "Placements": []
+  },
+  "ScaleRoot": 2,
+  "ScaleType": "Dorian",
+  "ScaleLocked": true,
+  "TrackViewTabColor": 0,
+  "LoopEnabled": true,
+  "LoopEndTick": 768,
+  "PaletteFilter": "General User"
+}
